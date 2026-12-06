@@ -1,15 +1,5 @@
-"""Clean raw parcel polygons and save them in the shared project format.
+"""Clean raw parcel polygons and save them in the shared project format."""
 
-Usage (from the repo root):
-    python src/data/prepare_parcels.py
-    python src/data/prepare_parcels.py --shrink 10 --min-area 0.5
-
-Input : data/parcels/parcels_raw.geojson
-        data/parcels/parcels_raw23.geojson
-        (both are merged; a parcel present in both is kept once)
-Output: data/parcels/parcels.parquet  (EPSG:32629, used by the pipeline)
-        data/parcels/parcels.geojson  (WGS84, for viewing on geojson.io)
-"""
 import argparse
 import sys
 from pathlib import Path
