@@ -39,3 +39,4 @@ for col in ["NDVI", "NDMI"]:
         lambda s: s.interpolate(limit_direction="both"))
 
 clean.to_parquet("data/interim/s2_clean.parquet", index=False)
+print(clean.head(10))
