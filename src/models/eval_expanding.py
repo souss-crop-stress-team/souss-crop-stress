@@ -7,7 +7,7 @@ from sklearn.metrics import average_precision_score, roc_auc_score
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
-K = 7  # horizon in days: MUST match the k used in features.parquet
+K = 3 # horizon in days
 
 df = pd.read_parquet("data/processed/features.parquet").sort_values(["parcel_id", "date"])
 df["year"] = df["date"].dt.year
