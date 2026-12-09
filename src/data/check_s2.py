@@ -1,13 +1,4 @@
-"""Check the Sentinel-2 Zarr files written by download_s2.py.
-
-Usage (from the repo root):
-    python src/data/check_s2.py
-
-Checks: at least 2 years, same CRS / grid / extent in every file, expected
-variables, reflectance in a sane range, no year with a different brightness
-(baseline offset problem), enough valid dates per month, and NDVI inside each
-parcel. Exit code is 1 if a check fails.
-"""
+"""Check the Sentinel-2 Zarr files written by download_s2.py."""
 import argparse
 import sys
 import warnings
