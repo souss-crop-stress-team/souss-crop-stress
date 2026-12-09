@@ -1,17 +1,4 @@
-"""Download Sentinel-2 L2A from Planetary Computer: one cloud-masked Zarr per year.
-
-Usage (from the repo root):
-    python src/data/download_s2.py --years 2023             # test with one year
-    python src/data/download_s2.py --years 2021 2022 2023 2024 2025
-    python src/data/download_s2.py --years 2023 --overwrite
-
-Input : data/parcels/parcels.parquet
-Output: data/raw/s2_rasters/s2_<year>.zarr
-        variables B04, B08, B11 (float32 reflectance, NaN where masked)
-        and SCL (uint8, raw scene classification), on a 20 m grid in EPSG:32629.
-
-The grid is computed from the parcels only, so it is identical in every year.
-"""
+"""Download Sentinel-2 L2A from Planetary Computer: one cloud-masked Zarr per year."""
 import argparse
 import shutil
 import sys
