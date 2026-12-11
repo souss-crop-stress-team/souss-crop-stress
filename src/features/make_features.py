@@ -26,7 +26,7 @@ f["date"] = df["date"]
 f["ndmi"] = df["NDMI"]
 f["ndvi"] = df["NDVI"]
 f["z_raw"] = df["z_raw"]
-
+ 
 # 2. CREATE FEATURES
 
 g = df.groupby("parcel_id", sort=False)
@@ -138,5 +138,3 @@ print(f.describe().round(3))
 
 print("\n=== FINAL MISSING VALUES ===")
 print(f.isna().sum().sum())
-
-print("\nFEATURE ENGINEERING COMPLETED")

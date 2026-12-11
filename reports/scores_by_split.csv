@@ -1,0 +1,5 @@
+,PR_AUC_onset,ROC_AUC_onset
+random,0.597,0.902
+temporal,0.57,0.839
+strict D=500,0.572,0.786
+strict D=1000,0.57,0.781
